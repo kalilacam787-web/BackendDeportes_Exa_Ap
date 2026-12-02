@@ -4,13 +4,12 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Third Party Services
+    | Servicios de terceros
     |--------------------------------------------------------------------------
     |
-    | This file is for storing the credentials for third party services such
-    | as Mailgun, Postmark, AWS and more. This file provides the de facto
-    | location for this type of information, allowing packages to have
-    | a conventional file to locate the various service credentials.
+    | Este archivo almacena las credenciales de servicios de terceros como
+    | Mailgun, Postmark o AWS. Los paquetes pueden usar esta ubicación común
+    | para encontrar las credenciales de cada servicio.
     |
     */
 
@@ -35,7 +34,7 @@ return [
         'cloud_name' => env('CLOUDINARY_CLOUD_NAME'),
         'api_key' => env('CLOUDINARY_API_KEY'),
         'api_secret' => env('CLOUDINARY_API_SECRET'),
-        'folder' => env('CLOUDINARY_FOLDER', 'concesionario/coches'),
+        'folder' => env('CLOUDINARY_FOLDER', 'gestion-deportiva/jugadores'),
     ],
 
 ];

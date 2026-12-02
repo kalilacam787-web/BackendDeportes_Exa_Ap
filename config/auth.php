@@ -4,12 +4,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Authentication Defaults
+    | Valores predeterminados de autenticación
     |--------------------------------------------------------------------------
     |
-    | This option controls the default authentication "guard" and password
-    | reset options for your application. You may change these defaults
-    | as required, but they're a perfect start for most applications.
+    | Esta opción define el guard de autenticación predeterminado y los
+    | ajustes para restablecer contraseñas. Puede modificarlos según se requiera.
     |
     */
 
@@ -20,18 +19,16 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Authentication Guards
+    | Guards de autenticación
     |--------------------------------------------------------------------------
     |
-    | Next, you may define every authentication guard for your application.
-    | Of course, a great default configuration has been defined for you
-    | here which uses session storage and the Eloquent user provider.
+    | Aquí se pueden definir los guards de autenticación. La configuración
+    | inicial utiliza sesiones y el proveedor de usuarios Eloquent.
     |
-    | All authentication drivers have a user provider. This defines how the
-    | users are actually retrieved out of your database or other storage
-    | mechanisms used by this application to persist your user's data.
+    | Cada controlador de autenticación tiene un proveedor de usuarios, que
+    | determina cómo se obtienen los usuarios desde la base de datos u otro medio.
     |
-    | Supported: "session"
+    | Disponible: "session"
     |
     */
 
@@ -44,18 +41,16 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | User Providers
+    | Proveedores de usuarios
     |--------------------------------------------------------------------------
     |
-    | All authentication drivers have a user provider. This defines how the
-    | users are actually retrieved out of your database or other storage
-    | mechanisms used by this application to persist your user's data.
+    | Cada controlador de autenticación tiene un proveedor de usuarios, que
+    | determina cómo se obtienen los usuarios desde la base de datos u otro medio.
     |
-    | If you have multiple user tables or models you may configure multiple
-    | sources which represent each model / table. These sources may then
-    | be assigned to any extra authentication guards you have defined.
+    | Si hay varias tablas o modelos de usuarios, se pueden configurar distintas
+    | fuentes y asignarlas a los guards de autenticación correspondientes.
     |
-    | Supported: "database", "eloquent"
+    | Disponibles: "database", "eloquent"
     |
     */
 
@@ -73,20 +68,17 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Resetting Passwords
+    | Restablecimiento de contraseñas
     |--------------------------------------------------------------------------
     |
-    | You may specify multiple password reset configurations if you have more
-    | than one user table or model in the application and you want to have
-    | separate password reset settings based on the specific user types.
+    | Se pueden definir varias configuraciones si la aplicación tiene varias
+    | tablas o modelos de usuario y requiere ajustes distintos para cada tipo.
     |
-    | The expiry time is the number of minutes that each reset token will be
-    | considered valid. This security feature keeps tokens short-lived so
-    | they have less time to be guessed. You may change this as needed.
+    | El tiempo de expiración indica cuántos minutos es válido cada token.
+    | Mantenerlo corto reduce el tiempo disponible para intentar adivinarlo.
     |
-    | The throttle setting is the number of seconds a user must wait before
-    | generating more password reset tokens. This prevents the user from
-    | quickly generating a very large amount of password reset tokens.
+    | El límite indica cuántos segundos se debe esperar antes de generar otro
+    | token y evita crear rápidamente una gran cantidad de tokens.
     |
     */
 
@@ -101,12 +93,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Password Confirmation Timeout
+    | Tiempo límite de confirmación de contraseña
     |--------------------------------------------------------------------------
     |
-    | Here you may define the amount of seconds before a password confirmation
-    | times out and the user is prompted to re-enter their password via the
-    | confirmation screen. By default, the timeout lasts for three hours.
+    | Define cuántos segundos transcurren antes de que expire la confirmación
+    | de contraseña y se solicite ingresarla de nuevo. El valor inicial es de tres horas.
     |
     */
 

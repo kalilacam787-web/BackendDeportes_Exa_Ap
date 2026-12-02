@@ -2,12 +2,11 @@
 
 /*
 |--------------------------------------------------------------------------
-| Create The Application
+| Crear la aplicación
 |--------------------------------------------------------------------------
 |
-| The first thing we will do is create a new Laravel application instance
-| which serves as the "glue" for all the components of Laravel, and is
-| the IoC container for the system binding all of the various parts.
+| Primero se crea una instancia de la aplicación Laravel, que conecta sus
+| componentes y actúa como contenedor IoC para enlazar sus distintas partes.
 |
 */
 
@@ -17,12 +16,11 @@ $app = new Illuminate\Foundation\Application(
 
 /*
 |--------------------------------------------------------------------------
-| Bind Important Interfaces
+| Vincular interfaces importantes
 |--------------------------------------------------------------------------
 |
-| Next, we need to bind some important interfaces into the container so
-| we will be able to resolve them when needed. The kernels serve the
-| incoming requests to this application from both the web and CLI.
+| Se enlazan las interfaces necesarias en el contenedor para poder resolverlas
+| cuando se necesiten. Los kernels atienden las solicitudes web y de consola.
 |
 */
 
@@ -43,12 +41,11 @@ $app->singleton(
 
 /*
 |--------------------------------------------------------------------------
-| Return The Application
+| Devolver la aplicación
 |--------------------------------------------------------------------------
 |
-| This script returns the application instance. The instance is given to
-| the calling script so we can separate the building of the instances
-| from the actual running of the application and sending responses.
+| Este script devuelve la instancia de la aplicación al proceso que lo invoca,
+| separando la creación de la instancia de su ejecución y del envío de respuestas.
 |
 */
 

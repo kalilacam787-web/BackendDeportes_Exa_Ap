@@ -4,12 +4,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Default Filesystem Disk
+    | Disco de archivos predeterminado
     |--------------------------------------------------------------------------
     |
-    | Here you may specify the default filesystem disk that should be used
-    | by the framework. The "local" disk, as well as a variety of cloud
-    | based disks are available to your application. Just store away!
+    | Aquí se selecciona el disco de archivos que usará el framework.
+    | La aplicación dispone de discos locales y de varios servicios en la nube.
     |
     */
 
@@ -17,14 +16,13 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Filesystem Disks
+    | Discos del sistema de archivos
     |--------------------------------------------------------------------------
     |
-    | Here you may configure as many filesystem "disks" as you wish, and you
-    | may even configure multiple disks of the same driver. Defaults have
-    | been set up for each driver as an example of the required values.
+    | Aquí se pueden configurar los discos del sistema de archivos, incluso
+    | varios con el mismo controlador. Cada controlador incluye valores de ejemplo.
     |
-    | Supported Drivers: "local", "ftp", "sftp", "s3"
+    | Controladores disponibles: "local", "ftp", "sftp", "s3"
     |
     */
 
@@ -60,12 +58,12 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Symbolic Links
+    | Enlaces simbólicos
     |--------------------------------------------------------------------------
     |
-    | Here you may configure the symbolic links that will be created when the
-    | `storage:link` Artisan command is executed. The array keys should be
-    | the locations of the links and the values should be their targets.
+    | Aquí se configuran los enlaces simbólicos que crea el comando Artisan
+    | `storage:link`. Las claves indican las ubicaciones de los enlaces y
+    | los valores, sus destinos.
     |
     */
 

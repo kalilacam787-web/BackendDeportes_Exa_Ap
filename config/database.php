@@ -6,12 +6,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Default Database Connection Name
+    | Nombre de la conexión predeterminada a la base de datos
     |--------------------------------------------------------------------------
     |
-    | Here you may specify which of the database connections below you wish
-    | to use as your default connection for all database work. Of course
-    | you may use many connections at once using the Database library.
+    | Aquí se elige la conexión que se usará de forma predeterminada para las
+    | operaciones con la base de datos. También se pueden usar varias conexiones.
     |
     */
 
@@ -19,17 +18,15 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Database Connections
+    | Conexiones a la base de datos
     |--------------------------------------------------------------------------
     |
-    | Here are each of the database connections setup for your application.
-    | Of course, examples of configuring each database platform that is
-    | supported by Laravel is shown below to make development simple.
+    | A continuación se configuran las conexiones de la aplicación. Se incluyen
+    | ejemplos para las plataformas de base de datos compatibles con Laravel.
     |
     |
-    | All database work in Laravel is done through the PHP PDO facilities
-    | so make sure you have the driver for your particular database of
-    | choice installed on your machine before you begin development.
+    | Laravel se conecta mediante PHP PDO. Antes de empezar, instala el
+    | controlador correspondiente a la base de datos que vayas a utilizar.
     |
     */
 
@@ -97,12 +94,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Migration Repository Table
+    | Tabla de registro de migraciones
     |--------------------------------------------------------------------------
     |
-    | This table keeps track of all the migrations that have already run for
-    | your application. Using this information, we can determine which of
-    | the migrations on disk haven't actually been run in the database.
+    | Esta tabla registra las migraciones ya ejecutadas y permite identificar
+    | cuáles de los archivos aún no se han aplicado a la base de datos.
     |
     */
 
@@ -110,12 +106,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Redis Databases
+    | Bases de datos Redis
     |--------------------------------------------------------------------------
     |
-    | Redis is an open source, fast, and advanced key-value store that also
-    | provides a richer body of commands than a typical key-value system
-    | such as APC or Memcached. Laravel makes it easy to dig right in.
+    | Redis es un almacén de clave y valor rápido y de código abierto, con un
+    | conjunto amplio de comandos. Laravel facilita su integración.
     |
     */
 

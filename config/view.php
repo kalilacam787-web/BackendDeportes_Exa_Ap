@@ -4,12 +4,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | View Storage Paths
+    | Rutas de almacenamiento de vistas
     |--------------------------------------------------------------------------
     |
-    | Most templating systems load templates from disk. Here you may specify
-    | an array of paths that should be checked for your views. Of course
-    | the usual Laravel view path has already been registered for you.
+    | La mayoría de los sistemas de plantillas carga los archivos desde disco.
+    | Aquí se indican las rutas que Laravel debe revisar para encontrar las vistas.
     |
     */
 
@@ -19,12 +18,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Compiled View Path
+    | Ruta de vistas compiladas
     |--------------------------------------------------------------------------
     |
-    | This option determines where all the compiled Blade templates will be
-    | stored for your application. Typically, this is within the storage
-    | directory. However, as usual, you are free to change this value.
+    | Esta opción indica dónde se guardan las plantillas Blade compiladas.
+    | Normalmente se encuentran en el directorio de almacenamiento.
     |
     */
 

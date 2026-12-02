@@ -6,12 +6,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Default Cache Store
+    | Almacén de caché predeterminado
     |--------------------------------------------------------------------------
     |
-    | This option controls the default cache connection that gets used while
-    | using this caching library. This connection is used when another is
-    | not explicitly specified when executing a given caching function.
+    | Esta opción define la conexión de caché predeterminada. Se utiliza
+    | cuando una función de caché no especifica otra conexión.
     |
     */
 
@@ -19,15 +18,14 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Cache Stores
+    | Almacenes de caché
     |--------------------------------------------------------------------------
     |
-    | Here you may define all of the cache "stores" for your application as
-    | well as their drivers. You may even define multiple stores for the
-    | same cache driver to group types of items stored in your caches.
+    | Aquí se definen los almacenes y sus controladores. Se pueden crear
+    | varios almacenes con el mismo controlador para agrupar los datos.
     |
-    | Supported drivers: "apc", "array", "database", "file",
-    |         "memcached", "redis", "dynamodb", "octane", "null"
+    | Controladores disponibles: "apc", "array", "database", "file",
+    | "memcached", "redis", "dynamodb", "octane", "null"
     |
     */
 
@@ -97,12 +95,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Cache Key Prefix
+    | Prefijo de las claves de caché
     |--------------------------------------------------------------------------
     |
-    | When utilizing the APC, database, memcached, Redis, or DynamoDB cache
-    | stores there might be other applications using the same cache. For
-    | that reason, you may prefix every cache key to avoid collisions.
+    | Si varias aplicaciones comparten los almacenes APC, database, memcached,
+    | Redis o DynamoDB, se puede añadir un prefijo a las claves para evitar conflictos.
     |
     */
 

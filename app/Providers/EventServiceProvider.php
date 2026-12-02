@@ -10,7 +10,7 @@ use Illuminate\Support\Facades\Event;
 class EventServiceProvider extends ServiceProvider
 {
     /**
-     * The event to listener mappings for the application.
+     * Relaciona los eventos de la aplicación con sus escuchas.
      *
      * @var array<class-string, array<int, class-string>>
      */
@@ -21,7 +21,7 @@ class EventServiceProvider extends ServiceProvider
     ];
 
     /**
-     * Register any events for your application.
+     * Registra los eventos de la aplicación.
      */
     public function boot(): void
     {
@@ -29,7 +29,7 @@ class EventServiceProvider extends ServiceProvider
     }
 
     /**
-     * Determine if events and listeners should be automatically discovered.
+     * Indica si los eventos y sus escuchas deben detectarse automáticamente.
      */
     public function shouldDiscoverEvents(): bool
     {

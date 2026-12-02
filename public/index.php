@@ -7,12 +7,12 @@ define('LARAVEL_START', microtime(true));
 
 /*
 |--------------------------------------------------------------------------
-| Check If The Application Is Under Maintenance
+| Comprobar si la aplicación está en mantenimiento
 |--------------------------------------------------------------------------
 |
-| If the application is in maintenance / demo mode via the "down" command
-| we will load this file so that any pre-rendered content can be shown
-| instead of starting the framework, which could cause an exception.
+| Si la aplicación está en mantenimiento o modo de demostración mediante el
+| comando "down", se carga este archivo para mostrar el contenido preparado
+| en lugar de iniciar el framework, lo que podría provocar una excepción.
 |
 */
 
@@ -22,12 +22,11 @@ if (file_exists($maintenance = __DIR__.'/../storage/framework/maintenance.php'))
 
 /*
 |--------------------------------------------------------------------------
-| Register The Auto Loader
+| Registrar el cargador automático
 |--------------------------------------------------------------------------
 |
-| Composer provides a convenient, automatically generated class loader for
-| this application. We just need to utilize it! We'll simply require it
-| into the script here so we don't need to manually load our classes.
+| Composer proporciona un cargador de clases generado automáticamente.
+| Solo hay que incluirlo aquí para no tener que cargar las clases manualmente.
 |
 */
 
@@ -35,12 +34,11 @@ require __DIR__.'/../vendor/autoload.php';
 
 /*
 |--------------------------------------------------------------------------
-| Run The Application
+| Ejecutar la aplicación
 |--------------------------------------------------------------------------
 |
-| Once we have the application, we can handle the incoming request using
-| the application's HTTP kernel. Then, we will send the response back
-| to this client's browser, allowing them to enjoy our application.
+| Una vez creada la aplicación, el kernel HTTP procesa la solicitud entrante.
+| Después, la respuesta se envía al navegador de la persona usuaria.
 |
 */
 

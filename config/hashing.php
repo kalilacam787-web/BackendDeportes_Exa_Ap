@@ -4,14 +4,13 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Default Hash Driver
+    | Controlador de hash predeterminado
     |--------------------------------------------------------------------------
     |
-    | This option controls the default hash driver that will be used to hash
-    | passwords for your application. By default, the bcrypt algorithm is
-    | used; however, you remain free to modify this option if you wish.
+    | Esta opción define el algoritmo que se usa para generar hashes de
+    | contraseñas. El valor inicial es bcrypt, pero puede modificarse.
     |
-    | Supported: "bcrypt", "argon", "argon2id"
+    | Opciones disponibles: "bcrypt", "argon", "argon2id"
     |
     */
 
@@ -19,12 +18,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Bcrypt Options
+    | Opciones de Bcrypt
     |--------------------------------------------------------------------------
     |
-    | Here you may specify the configuration options that should be used when
-    | passwords are hashed using the Bcrypt algorithm. This will allow you
-    | to control the amount of time it takes to hash the given password.
+    | Aquí se definen las opciones para generar hashes de contraseñas con
+    | Bcrypt, incluido el tiempo empleado en procesar cada contraseña.
     |
     */
 
@@ -35,12 +33,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Argon Options
+    | Opciones de Argon
     |--------------------------------------------------------------------------
     |
-    | Here you may specify the configuration options that should be used when
-    | passwords are hashed using the Argon algorithm. These will allow you
-    | to control the amount of time it takes to hash the given password.
+    | Aquí se definen las opciones para generar hashes de contraseñas con
+    | Argon, incluido el tiempo empleado en procesar cada contraseña.
     |
     */
 

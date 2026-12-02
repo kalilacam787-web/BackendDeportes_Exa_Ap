@@ -4,14 +4,13 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Cross-Origin Resource Sharing (CORS) Configuration
+    | Configuración para compartir recursos entre orígenes (CORS)
     |--------------------------------------------------------------------------
     |
-    | Here you may configure your settings for cross-origin resource sharing
-    | or "CORS". This determines what cross-origin operations may execute
-    | in web browsers. You are free to adjust these settings as needed.
+    | Aquí se configura el intercambio de recursos entre orígenes y las
+    | operaciones que pueden ejecutarse desde los navegadores.
     |
-    | To learn more: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
+    | Más información: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
     |
     */
 

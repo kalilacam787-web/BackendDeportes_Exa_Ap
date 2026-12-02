@@ -4,14 +4,13 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Default Broadcaster
+    | Difusor predeterminado
     |--------------------------------------------------------------------------
     |
-    | This option controls the default broadcaster that will be used by the
-    | framework when an event needs to be broadcast. You may set this to
-    | any of the connections defined in the "connections" array below.
+    | Esta opción determina el difusor que utiliza el framework al emitir
+    | eventos. Puede ser cualquiera de las conexiones definidas más abajo.
     |
-    | Supported: "pusher", "ably", "redis", "log", "null"
+    | Opciones disponibles: "pusher", "ably", "redis", "log", "null"
     |
     */
 
@@ -19,12 +18,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Broadcast Connections
+    | Conexiones de difusión
     |--------------------------------------------------------------------------
     |
-    | Here you may define all of the broadcast connections that will be used
-    | to broadcast events to other systems or over websockets. Samples of
-    | each available type of connection are provided inside this array.
+    | Aquí se definen las conexiones para emitir eventos a otros sistemas o
+    | mediante WebSockets. Se incluyen ejemplos de cada tipo disponible.
     |
     */
 
@@ -44,7 +42,7 @@ return [
                 'useTLS' => env('PUSHER_SCHEME', 'https') === 'https',
             ],
             'client_options' => [
-                // Guzzle client options: https://docs.guzzlephp.org/en/stable/request-options.html
+                // Opciones del cliente Guzzle: https://docs.guzzlephp.org/en/stable/request-options.html
             ],
         ],
 

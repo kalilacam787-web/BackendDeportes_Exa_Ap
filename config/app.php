@@ -7,12 +7,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Application Name
+    | Nombre de la aplicación
     |--------------------------------------------------------------------------
     |
-    | This value is the name of your application. This value is used when the
-    | framework needs to place the application's name in a notification or
-    | any other location as required by the application or its packages.
+    | Este valor es el nombre de la aplicación. El framework lo usa en las
+    | notificaciones y en otros lugares que necesiten mostrarlo.
     |
     */
 
@@ -20,12 +19,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Application Environment
+    | Entorno de la aplicación
     |--------------------------------------------------------------------------
     |
-    | This value determines the "environment" your application is currently
-    | running in. This may determine how you prefer to configure various
-    | services the application utilizes. Set this in your ".env" file.
+    | Este valor indica el entorno en el que se ejecuta la aplicación y puede
+    | afectar la configuración de sus servicios. Se define en el archivo ".env".
     |
     */
 
@@ -33,12 +31,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Application Debug Mode
+    | Modo de depuración de la aplicación
     |--------------------------------------------------------------------------
     |
-    | When your application is in debug mode, detailed error messages with
-    | stack traces will be shown on every error that occurs within your
-    | application. If disabled, a simple generic error page is shown.
+    | En modo de depuración se muestran mensajes de error detallados y sus
+    | trazas. Si se desactiva, se muestra una página de error genérica.
     |
     */
 
@@ -46,12 +43,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Application URL
+    | URL de la aplicación
     |--------------------------------------------------------------------------
     |
-    | This URL is used by the console to properly generate URLs when using
-    | the Artisan command line tool. You should set this to the root of
-    | your application so that it is used when running Artisan tasks.
+    | La consola usa esta URL para generar direcciones al ejecutar Artisan.
+    | Debe apuntar a la raíz de la aplicación.
     |
     */
 
@@ -61,12 +57,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Application Timezone
+    | Zona horaria de la aplicación
     |--------------------------------------------------------------------------
     |
-    | Here you may specify the default timezone for your application, which
-    | will be used by the PHP date and date-time functions. We have gone
-    | ahead and set this to a sensible default for you out of the box.
+    | Aquí se define la zona horaria predeterminada de la aplicación para las
+    | funciones de fecha y hora de PHP. El valor inicial es UTC.
     |
     */
 
@@ -74,12 +69,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Application Locale Configuration
+    | Configuración regional de la aplicación
     |--------------------------------------------------------------------------
     |
-    | The application locale determines the default locale that will be used
-    | by the translation service provider. You are free to set this value
-    | to any of the locales which will be supported by the application.
+    | El idioma de la aplicación determina la configuración regional que usa
+    | el servicio de traducción. Se puede elegir cualquier idioma compatible.
     |
     */
 
@@ -87,12 +81,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Application Fallback Locale
+    | Idioma alternativo de la aplicación
     |--------------------------------------------------------------------------
     |
-    | The fallback locale determines the locale to use when the current one
-    | is not available. You may change the value to correspond to any of
-    | the language folders that are provided through your application.
+    | El idioma alternativo se usa cuando el idioma actual no está disponible.
+    | Puede corresponder a cualquiera de los idiomas incluidos en la aplicación.
     |
     */
 
@@ -100,12 +93,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Faker Locale
+    | Idioma de Faker
     |--------------------------------------------------------------------------
     |
-    | This locale will be used by the Faker PHP library when generating fake
-    | data for your database seeds. For example, this will be used to get
-    | localized telephone numbers, street address information and more.
+    | Faker usa este idioma al generar datos de prueba para la base de datos,
+    | como números de teléfono y direcciones localizadas.
     |
     */
 
@@ -113,12 +105,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Encryption Key
+    | Clave de cifrado
     |--------------------------------------------------------------------------
     |
-    | This key is used by the Illuminate encrypter service and should be set
-    | to a random, 32 character string, otherwise these encrypted strings
-    | will not be safe. Please do this before deploying an application!
+    | Esta clave la utiliza el servicio de cifrado de Illuminate. Debe ser una
+    | cadena aleatoria de 32 caracteres para proteger los datos cifrados.
     |
     */
 
@@ -128,14 +119,13 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Maintenance Mode Driver
+    | Controlador del modo de mantenimiento
     |--------------------------------------------------------------------------
     |
-    | These configuration options determine the driver used to determine and
-    | manage Laravel's "maintenance mode" status. The "cache" driver will
-    | allow maintenance mode to be controlled across multiple machines.
+    | Estas opciones determinan cómo se administra el modo de mantenimiento
+    | de Laravel. El controlador "cache" permite coordinar varios servidores.
     |
-    | Supported drivers: "file", "cache"
+    | Controladores disponibles: "file", "cache"
     |
     */
 
@@ -146,22 +136,21 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Autoloaded Service Providers
+    | Proveedores de servicios cargados automáticamente
     |--------------------------------------------------------------------------
     |
-    | The service providers listed here will be automatically loaded on the
-    | request to your application. Feel free to add your own services to
-    | this array to grant expanded functionality to your applications.
+    | Estos proveedores de servicios se cargan automáticamente en cada
+    | solicitud. Se pueden agregar otros para ampliar la aplicación.
     |
     */
 
     'providers' => ServiceProvider::defaultProviders()->merge([
         /*
-         * Package Service Providers...
+         * Proveedores de servicios de paquetes...
          */
 
         /*
-         * Application Service Providers...
+         * Proveedores de servicios de la aplicación...
          */
         App\Providers\AppServiceProvider::class,
         App\Providers\AuthServiceProvider::class,
@@ -172,12 +161,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Class Aliases
+    | Alias de clases
     |--------------------------------------------------------------------------
     |
-    | This array of class aliases will be registered when this application
-    | is started. However, feel free to register as many as you wish as
-    | the aliases are "lazy" loaded so they don't hinder performance.
+    | Estos alias de clases se registran al iniciar la aplicación. Se pueden
+    | agregar más; se cargan de forma diferida para no afectar el rendimiento.
     |
     */
 

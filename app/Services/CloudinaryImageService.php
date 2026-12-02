@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Exceptions\CloudinaryConfigurationException;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Http;
 use RuntimeException;
@@ -78,7 +79,7 @@ class CloudinaryImageService
 
         foreach (['cloud_name', 'api_key', 'api_secret', 'folder'] as $key) {
             if (! is_string($credentials[$key]) || $credentials[$key] === '') {
-                throw new RuntimeException('Configura las credenciales de Cloudinary en el archivo .env.');
+                throw new CloudinaryConfigurationException('Faltan las credenciales de Cloudinary.');
             }
         }
 

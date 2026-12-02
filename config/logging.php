@@ -9,12 +9,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Default Log Channel
+    | Canal de registro predeterminado
     |--------------------------------------------------------------------------
     |
-    | This option defines the default log channel that gets used when writing
-    | messages to the logs. The name specified in this option should match
-    | one of the channels defined in the "channels" configuration array.
+    | Esta opción define el canal predeterminado para escribir mensajes en
+    | los registros. Debe coincidir con uno de los canales configurados abajo.
     |
     */
 
@@ -22,12 +21,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Deprecations Log Channel
+    | Canal de registro de funciones obsoletas
     |--------------------------------------------------------------------------
     |
-    | This option controls the log channel that should be used to log warnings
-    | regarding deprecated PHP and library features. This allows you to get
-    | your application ready for upcoming major versions of dependencies.
+    | Este canal registra advertencias sobre funciones obsoletas de PHP y
+    | bibliotecas, para preparar la aplicación ante futuras versiones.
     |
     */
 
@@ -38,16 +36,14 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Log Channels
+    | Canales de registro
     |--------------------------------------------------------------------------
     |
-    | Here you may configure the log channels for your application. Out of
-    | the box, Laravel uses the Monolog PHP logging library. This gives
-    | you a variety of powerful log handlers / formatters to utilize.
+    | Aquí se configuran los canales de registro de la aplicación. Laravel
+    | utiliza Monolog, que ofrece varios controladores y formatos de registro.
     |
-    | Available Drivers: "single", "daily", "slack", "syslog",
-    |                    "errorlog", "monolog",
-    |                    "custom", "stack"
+    | Controladores disponibles: "single", "daily", "slack", "syslog",
+    | "errorlog", "monolog", "custom", "stack"
     |
     */
 

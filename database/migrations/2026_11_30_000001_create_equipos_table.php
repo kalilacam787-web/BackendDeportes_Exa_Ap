@@ -8,15 +8,15 @@ return new class extends Migration
 {
     public function up(): void
     {
-        Schema::table('coches', function (Blueprint $table) {
-            $table->string('foto_public_id', 255)->nullable();
+        Schema::create('equipos', function (Blueprint $table) {
+            $table->id();
+            $table->string('nombre', 100)->unique();
+            $table->timestamps();
         });
     }
 
     public function down(): void
     {
-        Schema::table('coches', function (Blueprint $table) {
-            $table->dropColumn('foto_public_id');
-        });
+        Schema::dropIfExists('equipos');
     }
 };

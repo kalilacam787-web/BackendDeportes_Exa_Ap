@@ -1,9 +1,9 @@
 <?php
 
 use App\Http\Controllers\Api\ApiController;
-use App\Http\Controllers\Api\ClienteController;
-use App\Http\Controllers\Api\CocheController;
-use App\Http\Controllers\Api\RevisionController;
+use App\Http\Controllers\Api\EquipoController;
+use App\Http\Controllers\Api\GolController;
+use App\Http\Controllers\Api\JugadorController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
@@ -12,9 +12,8 @@ use Illuminate\Support\Facades\Route;
 | API Routes
 |--------------------------------------------------------------------------
 |
-| Here is where you can register API routes for your application. These
-| routes are loaded by the RouteServiceProvider and all of them will
-| be assigned to the "api" middleware group. Make something great!
+| Aquí se registran las rutas de la API. RouteServiceProvider las carga
+| y las asigna al grupo de middleware "api".
 |
 */
 
@@ -24,7 +23,10 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
 
 Route::get('/status', [ApiController::class, 'status']);
 
-Route::apiResource('clientes', ClienteController::class);
-Route::apiResource('coches', CocheController::class)->parameters(['coches' => 'coche']);
-Route::get('/coches/{coche}/revisiones', [RevisionController::class, 'forCoche']);
-Route::apiResource('revisiones', RevisionController::class)->parameters(['revisiones' => 'revision']);
+Route::apiResource('equipos', EquipoController::class)
+    ->parameters(['equipos' => 'equipo']);
+Route::apiResource('jugadores', JugadorController::class)
+    ->parameters(['jugadores' => 'jugador']);
+Route::delete('/jugadores/{jugador}/foto', [JugadorController::class, 'destroyFoto']);
+Route::apiResource('goles', GolController::class)
+    ->parameters(['goles' => 'gol']);

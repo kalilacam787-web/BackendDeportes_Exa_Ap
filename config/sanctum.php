@@ -6,12 +6,12 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Stateful Domains
+    | Dominios con estado
     |--------------------------------------------------------------------------
     |
-    | Requests from the following domains / hosts will receive stateful API
-    | authentication cookies. Typically, these should include your local
-    | and production domains which access your API via a frontend SPA.
+    | Las solicitudes desde estos dominios o hosts recibirán cookies de
+    | autenticación para la API. Incluye los dominios locales y de producción
+    | que acceden a la API mediante una aplicación de una sola página.
     |
     */
 
@@ -23,13 +23,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Sanctum Guards
+    | Guards de Sanctum
     |--------------------------------------------------------------------------
     |
-    | This array contains the authentication guards that will be checked when
-    | Sanctum is trying to authenticate a request. If none of these guards
-    | are able to authenticate the request, Sanctum will use the bearer
-    | token that's present on an incoming request for authentication.
+    | Esta lista contiene los guards que Sanctum verifica al autenticar una
+    | solicitud. Si ninguno la autentica, se utiliza el token bearer recibido.
     |
     */
 
@@ -37,12 +35,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Expiration Minutes
+    | Minutos hasta el vencimiento
     |--------------------------------------------------------------------------
     |
-    | This value controls the number of minutes until an issued token will be
-    | considered expired. This will override any values set in the token's
-    | "expires_at" attribute, but first-party sessions are not affected.
+    | Este valor determina cuántos minutos tarda un token en vencer. Tiene
+    | prioridad sobre el atributo "expires_at", pero no afecta las sesiones propias.
     |
     */
 
@@ -50,14 +47,14 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Token Prefix
+    | Prefijo del token
     |--------------------------------------------------------------------------
     |
-    | Sanctum can prefix new tokens in order to take advantage of numerous
-    | security scanning initiatives maintained by open source platforms
-    | that notify developers if they commit tokens into repositories.
+    | Sanctum puede añadir un prefijo a los tokens para aprovechar los sistemas
+    | de análisis de seguridad de las plataformas de código abierto, que alertan
+    | cuando se suben tokens a los repositorios.
     |
-    | See: https://docs.github.com/en/code-security/secret-scanning/about-secret-scanning
+    | Consulta: https://docs.github.com/en/code-security/secret-scanning/about-secret-scanning
     |
     */
 
@@ -65,12 +62,12 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Sanctum Middleware
+    | Middleware de Sanctum
     |--------------------------------------------------------------------------
     |
-    | When authenticating your first-party SPA with Sanctum you may need to
-    | customize some of the middleware Sanctum uses while processing the
-    | request. You may change the middleware listed below as required.
+    | Al autenticar una aplicación propia de una sola página con Sanctum,
+    | puede ser necesario personalizar el middleware que procesa la solicitud.
+    | Modifica la lista siguiente según sea necesario.
     |
     */
 

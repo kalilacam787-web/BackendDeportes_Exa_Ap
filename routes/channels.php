@@ -4,12 +4,11 @@ use Illuminate\Support\Facades\Broadcast;
 
 /*
 |--------------------------------------------------------------------------
-| Broadcast Channels
+| Canales de difusión
 |--------------------------------------------------------------------------
 |
-| Here you may register all of the event broadcasting channels that your
-| application supports. The given channel authorization callbacks are
-| used to check if an authenticated user can listen to the channel.
+| Aquí se registran los canales de difusión de eventos de la aplicación.
+| Las funciones de autorización comprueban quién puede escuchar cada canal.
 |
 */
 

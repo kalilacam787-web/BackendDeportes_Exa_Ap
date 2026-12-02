@@ -4,12 +4,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Default Mailer
+    | Servicio de correo predeterminado
     |--------------------------------------------------------------------------
     |
-    | This option controls the default mailer that is used to send any email
-    | messages sent by your application. Alternative mailers may be setup
-    | and used as needed; however, this mailer will be used by default.
+    | Este servicio se usa para enviar los correos de la aplicación, salvo
+    | que se especifique otro servicio de correo.
     |
     */
 
@@ -17,19 +16,17 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Mailer Configurations
+    | Configuración de servicios de correo
     |--------------------------------------------------------------------------
     |
-    | Here you may configure all of the mailers used by your application plus
-    | their respective settings. Several examples have been configured for
-    | you and you are free to add your own as your application requires.
+    | Aquí se configuran los servicios de correo y sus ajustes. Se incluyen
+    | algunos ejemplos y se pueden agregar otros según las necesidades.
     |
-    | Laravel supports a variety of mail "transport" drivers to be used while
-    | sending an e-mail. You will specify which one you are using for your
-    | mailers below. You are free to add additional mailers as required.
+    | Laravel admite distintos controladores de transporte para enviar correo.
+    | Selecciona aquí los que utilizará la aplicación y agrega otros si hace falta.
     |
-    | Supported: "smtp", "sendmail", "mailgun", "ses", "ses-v2",
-    |            "postmark", "log", "array", "failover", "roundrobin"
+    | Disponibles: "smtp", "sendmail", "mailgun", "ses", "ses-v2",
+    | "postmark", "log", "array", "failover", "roundrobin"
     |
     */
 
@@ -98,12 +95,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Global "From" Address
+    | Dirección global del remitente
     |--------------------------------------------------------------------------
     |
-    | You may wish for all e-mails sent by your application to be sent from
-    | the same address. Here, you may specify a name and address that is
-    | used globally for all e-mails that are sent by your application.
+    | Si todos los correos deben usar la misma dirección de remitente, define
+    | aquí el nombre y la dirección que se aplicarán de forma global.
     |
     */
 
@@ -114,12 +110,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Markdown Mail Settings
+    | Ajustes de correo con Markdown
     |--------------------------------------------------------------------------
     |
-    | If you are using Markdown based email rendering, you may configure your
-    | theme and component paths here, allowing you to customize the design
-    | of the emails. Or, you may simply stick with the Laravel defaults!
+    | Si los correos se generan con Markdown, aquí puedes configurar el tema
+    | y las rutas de los componentes para personalizar su diseño.
     |
     */
 

@@ -5,12 +5,12 @@ use Illuminate\Support\Facades\Artisan;
 
 /*
 |--------------------------------------------------------------------------
-| Console Routes
+| Rutas de consola
 |--------------------------------------------------------------------------
 |
-| This file is where you may define all of your Closure based console
-| commands. Each Closure is bound to a command instance allowing a
-| simple approach to interacting with each command's IO methods.
+| En este archivo se pueden definir comandos de consola basados en Closure.
+| Cada Closure se vincula a una instancia del comando para facilitar el uso
+| de sus métodos de entrada y salida.
 |
 */
 

@@ -13,7 +13,7 @@ class User extends Authenticatable
     use HasApiTokens, HasFactory, Notifiable;
 
     /**
-     * Atributos que se pueden asignar de forma masiva.
+     * atributos que se pueden asignar de forma masiva.
      *
      * @var array<int, string>
      */
@@ -26,7 +26,6 @@ class User extends Authenticatable
 
     /**
      * Atributos que se deben ocultar al serializar.
-     *
      * @var array<int, string>
      */
     protected $hidden = [

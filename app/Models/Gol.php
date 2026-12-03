@@ -10,12 +10,12 @@ class Gol extends Model
 {
     use HasFactory;
 
-    protected $table = 'goles';
+     protected $table ='goles';
 
-    protected $fillable = ['minuto', 'fecha', 'id_jugador'];
+    protected $fillable =['minuto', 'fecha', 'id_jugador'];
 
     public function jugador(): BelongsTo
     {
-        return $this->belongsTo(Jugador::class, 'id_jugador');
+        return $this->belongsTo(Jugador::class,'id_jugador');
     }
 }

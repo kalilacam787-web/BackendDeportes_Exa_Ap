@@ -20,16 +20,15 @@ class GolController extends Controller
     public function store(Request $request): JsonResponse
     {
         $datos = $request->validate([
-            'minuto' => ['required', 'integer', 'min:0', 'max:120'],
-            'fecha' => ['required', 'date'],
-            'id_jugador' => ['required', 'integer', Rule::exists('jugadores', 'id')],
+            'minuto'=> ['required', 'integer', 'min:0', 'max:120'],
+              'fecha'=> ['required', 'date'],
+            'id_jugador'=> ['required', 'integer', Rule::exists('jugadores', 'id')],
         ]);
 
         $gol = Gol::create($datos);
 
         return response()->json($gol->load('jugador.equipo'), 201);
     }
-
     public function show(Gol $gol): JsonResponse
     {
         return response()->json($gol->load('jugador.equipo'));
@@ -43,8 +42,7 @@ class GolController extends Controller
             'fecha' => [...$requerido, 'date'],
             'id_jugador' => [...$requerido, 'integer', Rule::exists('jugadores', 'id')],
         ]);
-
-        $gol->update($datos);
+    $gol->update($datos);
 
         return response()->json($gol->fresh()->load('jugador.equipo'));
     }
@@ -52,7 +50,6 @@ class GolController extends Controller
     public function destroy(Gol $gol): JsonResponse
     {
         $gol->delete();
-
         return response()->json(null, 200);
     }
 }

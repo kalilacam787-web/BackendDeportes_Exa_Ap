@@ -11,7 +11,7 @@ class ApiController extends Controller
     {
         return response()->json([
             
-            'status' => 'ok',
+            'status' =>'ok',
         ]);
     }
 }

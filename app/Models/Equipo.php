@@ -16,6 +16,6 @@ class Equipo extends Model
 
     public function jugadores(): HasMany
     {
-        return $this->hasMany(Jugador::class, 'equipo_id');
+        return $this->hasMany(Jugador::class,'equipo_id');
     }
 }

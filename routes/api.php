@@ -24,9 +24,11 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
 Route::get('/status', [ApiController::class, 'status']);
 
 Route::apiResource('equipos', EquipoController::class)
-    ->parameters(['equipos' => 'equipo']);
-Route::apiResource('jugadores', JugadorController::class)
-    ->parameters(['jugadores' => 'jugador']);
+     ->parameters(['equipos'=> 'equipo']);
+
+  Route::apiResource('jugadores', JugadorController::class)
+    ->parameters(['jugadores'=> 'jugador']);
 Route::delete('/jugadores/{jugador}/foto', [JugadorController::class, 'destroyFoto']);
+
 Route::apiResource('goles', GolController::class)
-    ->parameters(['goles' => 'gol']);
+    ->parameters(['goles'=> 'gol']);

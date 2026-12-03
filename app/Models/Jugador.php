@@ -11,7 +11,7 @@ class Jugador extends Model
 {
     use HasFactory;
 
-    protected $table = 'jugadores';
+    protected $table ='jugadores';
 
     protected $fillable = [
         'cedula',

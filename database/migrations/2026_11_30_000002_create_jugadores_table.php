@@ -32,10 +32,11 @@ return new class extends Migration
             $table->unsignedTinyInteger('dorsal');
 
             // Relaciona el jugador con su equipo.
-            // Impide eliminar  equipos que todavía tenga jugadores.
+            // Hace que no se pueda eliminar  equipos que todavía tenga jugadores.
+           
             $table->foreignId('equipo_id')->constrained('equipos')->restrictOnDelete();
 
-            // Agrega las fechas de creación y las actualizaciones
+            // Agrega las fechas de creación y ctualizaciones
             $table->timestamps();
         });
     }

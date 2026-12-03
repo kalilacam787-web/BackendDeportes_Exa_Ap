@@ -38,7 +38,7 @@ class EquipoController extends Controller
     {
         $requerido = $request->isMethod('put') ? ['required'] : ['sometimes', 'required'];
         $datos = $request->validate([
-            'nombre' => [
+            'nombre'=> [
                 ...$requerido,
                 'string',
                 'max:100',
@@ -58,15 +58,13 @@ class EquipoController extends Controller
                 'message' => 'No se puede eliminar el equipo porque tiene jugadores asociados.',
             ], 400);
         }
-
         try {
             $equipo->delete();
-        } catch (QueryException) {
-            return response()->json([
+          }catch (QueryException) {
+             return response()->json([
                 'message' => 'No se puede eliminar el equipo por restricciones de integridad referencial.',
             ], 400);
         }
-
         return response()->json(null, 200);
     }
 }
